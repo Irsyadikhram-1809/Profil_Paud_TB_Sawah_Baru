@@ -1,0 +1,49 @@
+{
+  "name": "SchoolProfile",
+  "type": "object",
+  "properties": {
+    "school_name": {
+      "type": "string",
+      "description": "Nama sekolah"
+    },
+    "tagline": {
+      "type": "string",
+      "description": "Tagline/slogan sekolah"
+    },
+    "description": {
+      "type": "string",
+      "description": "Deskripsi singkat sekolah"
+    },
+    "founded_year": {
+      "type": "string",
+      "description": "Tahun berdiri"
+    },
+    "address": {
+      "type": "string",
+      "description": "Alamat lengkap"
+    },
+    "logo_url": {
+      "type": "string",
+      "description": "URL logo sekolah"
+    },
+    "hero_image_url": {
+      "type": "string",
+      "description": "URL gambar hero"
+    },
+    "total_students": {
+      "type": "string",
+      "description": "Jumlah siswa terdaftar"
+    },
+    "vision": {
+      "type": "string",
+      "description": "Visi sekolah"
+    },
+    "mission": {
+      "type": "string",
+      "description": "Misi sekolah (pisah dengan baris baru)"
+    }
+  },
+  "required": [
+    "school_name"
+  ]
+}

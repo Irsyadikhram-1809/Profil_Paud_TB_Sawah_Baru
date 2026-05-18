@@ -1,0 +1,22 @@
+[
+  {
+    "id": "contact-nita-001",
+    "name": "Nita Lokasari, S.Pd",
+    "role": "Kepala Sekolah",
+    "phone": "0877-1126-0988",
+    "whatsapp": "6208771126098",
+    "order": 0,
+    "is_active": true,
+    "created_at": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "contact-andi-001",
+    "name": "Andi Setiawan, SE",
+    "role": "Bendahara",
+    "phone": "0858-9117-1301",
+    "whatsapp": "6208589117131",
+    "order": 1,
+    "is_active": true,
+    "created_at": "2026-01-01T00:00:00.000Z"
+  }
+]

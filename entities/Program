@@ -1,0 +1,35 @@
+{
+  "name": "Program",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Nama program"
+    },
+    "description": {
+      "type": "string",
+      "description": "Deskripsi program"
+    },
+    "icon": {
+      "type": "string",
+      "description": "Nama icon (lucide)"
+    },
+    "color": {
+      "type": "string",
+      "description": "Warna tema program"
+    },
+    "order": {
+      "type": "number",
+      "description": "Urutan tampil"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true,
+      "description": "Aktif/tidak"
+    }
+  },
+  "required": [
+    "title",
+    "description"
+  ]
+}

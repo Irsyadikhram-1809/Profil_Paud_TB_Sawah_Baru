@@ -1,0 +1,35 @@
+{
+  "name": "Contact",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nama lengkap"
+    },
+    "role": {
+      "type": "string",
+      "description": "Jabatan/peran"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Nomor HP (format: 0812-xxxx-xxxx)"
+    },
+    "whatsapp": {
+      "type": "string",
+      "description": "Nomor WA (format internasional: 628xx)"
+    },
+    "order": {
+      "type": "number",
+      "description": "Urutan tampil"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true,
+      "description": "Aktif/tidak"
+    }
+  },
+  "required": [
+    "name",
+    "phone"
+  ]
+}

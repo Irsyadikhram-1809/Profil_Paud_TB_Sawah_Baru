@@ -1,0 +1,27 @@
+{
+  "name": "GalleryPhoto",
+  "type": "object",
+  "properties": {
+    "caption": {
+      "type": "string",
+      "description": "Keterangan foto"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "URL foto"
+    },
+    "order": {
+      "type": "number",
+      "description": "Urutan tampil"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true,
+      "description": "Tampil/tidak"
+    }
+  },
+  "required": [
+    "image_url",
+    "caption"
+  ]
+}

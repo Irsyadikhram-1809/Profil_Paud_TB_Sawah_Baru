@@ -1,0 +1,31 @@
+{
+  "name": "Facility",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "Nama fasilitas"
+    },
+    "description": {
+      "type": "string",
+      "description": "Deskripsi fasilitas"
+    },
+    "icon": {
+      "type": "string",
+      "description": "Nama icon (lucide)"
+    },
+    "order": {
+      "type": "number",
+      "description": "Urutan tampil"
+    },
+    "is_active": {
+      "type": "boolean",
+      "default": true,
+      "description": "Aktif/tidak"
+    }
+  },
+  "required": [
+    "title",
+    "description"
+  ]
+}
